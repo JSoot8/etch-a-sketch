@@ -24,3 +24,8 @@ function sketchPadGenerate (sideSize) {
         counter++
     }
 }
+
+//make a pallete so can color the grid
+//have a universal scope variable with the current color chosen
+//when clicking on a square replace the background color to the one in the variable
+//change the variable to whatever color is clicked on a pallete to the side or something
